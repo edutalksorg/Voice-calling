@@ -36,6 +36,7 @@ import UsersAdmin from "@/pages/Admin/Users";
 // ---------- Extras ----------
 import ApiSmoke from "@/pages/ApiSmoke";
 import Applications from "@/pages/Applications";
+import VoiceCallDebug from "@/pages/VoiceCallDebug";
 import { useAuth } from "@/contexts/AuthContext";
 
 /** Protect any route for authenticated users */
@@ -185,6 +186,7 @@ export default function App() {
 
         {/* Utilities */}
         <Route path="/api-smoke" element={<ApiSmoke />} />
+        <Route path="/voice-debug" element={<VoiceCallDebug />} />
 
         {/* Fallback */}
         <Route path="*" element={<div className="p-6">Page not found.</div>} />
